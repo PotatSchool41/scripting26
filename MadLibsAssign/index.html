@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Madlibs</title>
+        <!-- Latest compiled and minified CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- My CSS -->
+    <link rel="stylesheet" href="css/custom.css">
+
+    <!-- Latest compiled JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</head>
+<body>
+    <header class="text-center my-5">
+        <h1>MadLibs!</h1>
+        <img src="Images/Brush.png" alt="Paint Brush">
+    </header>
+    <div class="container my-5">            
+        <!-- -------Title Buttons------- -->
+        <div class="row my-5">
+            <div class="col-sm-12 text-center">
+                <h2>Select a Title</h2>
+                <form action="javascript: write();">
+                    <input type="radio" name="Title" id="Sensei" value="Sensei">
+                    <label for="Sensei">Sensei</label>
+                    <input type="radio" name="Title" id="Master" value="Master">
+                    <label for="Master">Master</label>
+                    <input type="radio" name="Title" id="Mister" value="Mister">
+                    <label for="Mister">Mister</label>
+                    <input type="radio" name="Title" id="Missus" value="Missus">
+                    <label for="Missus">Missus</label>
+
+                </form>
+            </div> <!--col end-->
+        </div> <!--row end-->
+        <!-- ----------text inputs---------- -->
+        <div class="row">
+            
+            <div class="col-sm-4">
+<form action="javascript: write();">
+                        <!-- Label -->
+                        <label for="Num1" class="form-label">Input a Number </label>
+                        <input type="number" class="form-control" id="Num1" name="Num1" placeholder="Input a Number">
+
+                        <!-- Label -->
+                        <label for="Adject" class="form-label">Input an Adjective </label>
+                        <input type="text" class="form-control" id="Adject" name="Adject" placeholder="Input a Describing Word">
+
+                        <!-- Label -->
+                        <label for="Act1" class="form-label">Input an Verb </label>
+                        <input type="text" class="form-control" id="Act1" name="Act1" placeholder="Input an Action Word">
+
+                        <!-- Label -->
+                        <label for="Hang" class="form-label">Input a Place You Hang Out At</label>
+                        <input type="text" class="form-control" id="Hang" name="Hang" placeholder="Example: Bar, Cafe">
+
+                        <!-- Label -->
+                        <label for="Hobby1" class="form-label">Input an Activity </label>
+                        <input type="text" class="form-control" id="Hobby1" name="Hobby1" placeholder="Example: Painting, Javalin">
+
+                        <!-- Label -->
+                        <label for="Name2" class="form-label">Input a Name </label>
+                        <input type="text" class="form-control" id="Name2" name="Name2" placeholder="Example: Wu, Jackie">
+</form>
+            </div> <!--col end-->
+            <div class="col-sm-4">
+<form action="javascript: write();">
+                        <!-- Label -->
+                        <label for="MainChar" class="form-label">Input a Profession </label>
+                        <input type="text" class="form-control" id="MainChar" name="MainChar" placeholder="Example: Blacksmith">
+  
+                        <!-- Label -->
+                        <label for="Thing1" class="form-label">Input an Object </label>
+                        <input type="text" class="form-control" id="Thing1" name="Thing1" placeholder="Example: Burger, Basketball, Pina Colada">
+
+                        <!-- Label -->
+                        <label for="Friend" class="form-label">Input an Name </label>
+                        <input type="text" class="form-control" id="Friend" name="Friend" placeholder="Example: Abby, Logan">
+
+                        <!-- Label -->
+                        <label for="Num2" class="form-label">Input a Number </label>
+                        <input type="number" class="form-control" id="Num2" name="Num2" placeholder="Input a Number">
+
+                        <!-- Label -->
+                        <label for="Move" class="form-label">Input a Movement Ending in S </label>
+                        <input type="text" class="form-control" id="Move" name="Move" placeholder="Example: Rolls, Walks">
+
+                        <!-- Label -->
+                        <label for="Ads" class="form-label">Input a Form of Advertising </label>
+                        <input type="text" class="form-control" id="Ads" name="Ads" placeholder="Example: Poster, TV Commercial">
+                        <!-- Label -->
+                        <label for="Greet" class="form-label">Input a Hand Greeting </label>
+                        <input type="text" class="form-control" id="Greet" name="Greet" placeholder="Example: Fist Bump, High Five">
+
+                        <div class="d-grid mt-3">
+                            <button type="submit" class="btn btn-outline-light">Get Mad!</button>
+                        </div>
+</form>
+            </div> <!--col end-->
+            <div class="col-sm-4">
+<form action="javascript: write();">
+                        <!-- Label -->
+                        <label for="Acted" class="form-label">Input a Past Tense Verb</label>
+                        <input type="text" class="form-control" id="Acted" name="Acted" placeholder="Example: Ran, Slapped">
+
+                        <!-- Label -->
+                        <label for="MedCon" class="form-label">Input a Medical Condition</label>
+                        <input type="text" class="form-control" id="MedCon" name="MedCon" placeholder="Example: Broken arm, IBS">
+
+                         <!-- Label -->
+                        <label for="Feels" class="form-label">Input a Feeling</label>
+                        <input type="text" class="form-control" id="Feels" name="Feels" placeholder="Example: Anger, Sadness, Joy"> 
+
+                        <!-- Label -->
+                        <label for="Order" class="form-label">Input a Plural of an Object </label>
+                        <input type="text" class="form-control" id="Order" name="Order" placeholder="Example: Baseballs, Chicken Tenders">
+
+                        <!-- Label -->
+                        <label for="Place" class="form-label">Input a Place </label>
+                        <input type="text" class="form-control" id="Place" name="Place" placeholder="Example: Downtown, New York">
+
+                        <!-- Label -->
+                        <label for="Hobby2" class="form-label">Input an Activity </label>
+                        <input type="text" class="form-control" id="Hobby2" name="Hobby2" placeholder="Example: Snowman Building, Pottery">
+
+                        
+</form>
+            </div> <!--col end-->
+
+        </div> <!--row end-->
+    </div> <!--contain end-->
+    <script src="java/formhandler.js"></script>
+
+
+
+    <div class="container">
+        <div class="row">
+            <div class="col-sm-12" id="Output">
+                <p>Your MadLib will appear here!</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
